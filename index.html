@@ -3,120 +3,464 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-
   <title>Kaye Velez | Portfolio</title>
-
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
 
-  <header>
-    <nav>
-      <h2 class="logo">Kaye Velez</h2>
-
-      <ul>
-        <li><a href="#about">About</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#skills">Skills</a></li>
-        <li><a href="#achievements">Achievements</a></li>
-        <li><a href="#contact">Contact</a></li>
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">KV<span class="accent">.</span></a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#achievements" class="nav-link">Achievements</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
       </ul>
-    </nav>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
 
-    <section class="hero">
-      <div class="hero-text">
-        <h1>Hello, I'm Kaye Velez</h1>
-        <p>A BSIT student building web and mobile-based systems.</p>
-        <a href="#projects" class="btn">View My Projects</a>
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="home">
+    <div class="hero-container">
+
+      <div class="hero-content">
+        <div class="hero-badge">
+          <span class="badge-dot"></span>
+          Available for Opportunities
+        </div>
+        <h1 class="hero-title">Hi, I'm <span class="gradient-text">Kaye Velez</span></h1>
+        <p class="hero-subtitle">BSIT Student &amp; Web Systems Developer</p>
+        <p class="hero-description">
+          I build practical web, mobile, and system-based applications that
+          solve real-world problems — from gym portals to clinic management systems.
+        </p>
+        <div class="hero-cta">
+          <a href="#projects" class="btn btn-primary">View Projects</a>
+          <a href="#contact" class="btn btn-outline">Contact Me</a>
+        </div>
+        <div class="hero-stack">
+          <span>HTML</span>
+          <span>CSS</span>
+          <span>JavaScript</span>
+          <span>React</span>
+          <span>Laravel</span>
+        </div>
       </div>
-    </section>
-  </header>
+
+      <div class="hero-visual">
+        <div class="code-card">
+          <div class="code-card-header">
+            <div class="dot red"></div>
+            <div class="dot yellow"></div>
+            <div class="dot green"></div>
+            <span class="code-filename">portfolio.js</span>
+          </div>
+          <pre class="code-content"><code><span class="ck">const</span> <span class="cv">developer</span> = {
+  <span class="cp">name</span>: <span class="cs">"Kaye Velez"</span>,
+  <span class="cp">role</span>: <span class="cs">"BSIT Student"</span>,
+  <span class="cp">stack</span>: [
+    <span class="cs">"React"</span>, <span class="cs">"Laravel"</span>,
+    <span class="cs">"Express"</span>, <span class="cs">"C#"</span>
+  ],
+  <span class="cp">passion</span>: <span class="cs">"Building systems"</span>
+};</code></pre>
+        </div>
+        <span class="floating-tag tag-1">React Native</span>
+        <span class="floating-tag tag-2">Laravel</span>
+        <span class="floating-tag tag-3">Express.js</span>
+      </div>
+
+    </div>
+    <div class="hero-scroll-hint">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
 
   <main>
 
-    <section id="about" class="section">
-      <h2>About Me</h2>
-      <p>
-        I am a Bachelor of Science in Information Technology student with experience
-        in creating web-based and mobile-based applications. I enjoy building systems
-        that solve real problems and improve user experience.
-      </p>
-    </section>
-
-    <section id="projects" class="section">
-      <h2>Projects</h2>
-
-      <div class="project-container">
-
-        <div class="project-card">
-          <img src="images/kdgym.png" alt="KD Gym Project" />
-          <h3>KDGym Membership Portal</h3>
-          <p>
-            A gym membership system with QR-based attendance and user management.
-          </p>
-          <p><strong>Technologies:</strong> Laravel, CSS, PHP, TypeScript, JavaScript, React Native, NativeWind/Tailwind</p>
+    <!-- ===== ABOUT ===== -->
+    <section id="about" class="section reveal">
+      <div class="section-container">
+        <div class="section-header">
+          <span class="section-tag">Who I Am</span>
+          <h2 class="section-title">About Me</h2>
         </div>
-
-        <div class="project-card">
-          <img src="images/paysync.png" alt="PaySync Project" />
-          <h3>PaySync Web-based Payroll and Scheduling System</h3>
-          <p>
-            A payroll and scheduling system for managing employee shifts, payroll records,
-            and attendance-related data.
-          </p>
-          <p><strong>Technologies:</strong> C#, Razor, HTML, CSS, SQL</p>
+        <div class="about-grid">
+          <div class="about-text">
+            <p>
+              I am a <strong>Bachelor of Science in Information Technology</strong> student with
+              a passion for building web, mobile, and system-based applications. I enjoy tackling
+              real-world problems through clean code and thoughtful design.
+            </p>
+            <p>
+              My experience spans full-stack development — from clinic management systems and
+              payroll platforms to cross-platform mobile apps. I am always learning and looking
+              for opportunities to grow as a developer.
+            </p>
+          </div>
+          <div class="about-cards">
+            <div class="info-card reveal">
+              <div class="info-icon">&#127891;</div>
+              <div class="info-card-text">
+                <strong>BSIT Student</strong>
+                <span>Information Technology</span>
+              </div>
+            </div>
+            <div class="info-card reveal">
+              <div class="info-icon">&#128205;</div>
+              <div class="info-card-text">
+                <strong>Philippines</strong>
+                <span>Based in PH</span>
+              </div>
+            </div>
+            <div class="info-card reveal">
+              <div class="info-icon">&#127760;</div>
+              <div class="info-card-text">
+                <strong>Web Development</strong>
+                <span>Frontend &amp; Backend</span>
+              </div>
+            </div>
+            <div class="info-card reveal">
+              <div class="info-icon">&#9881;&#65039;</div>
+              <div class="info-card-text">
+                <strong>System Development</strong>
+                <span>Web &amp; Mobile Systems</span>
+              </div>
+            </div>
+          </div>
         </div>
-
-        <div class="project-card">
-          <img src="images/enlogada.png" alt="Enlogada Project" />
-          <h3>Enlogada Clinic System</h3>
-          <p>
-            A clinic management system for handling patient visits, laboratory requests,
-            results, and clinic transaction records.
-          </p>
-          <p><strong>Technologies:</strong> Axios, Tailwind CSS, CSS3, Express.js, React.js</p>
-        </div>
-
       </div>
     </section>
 
-    <section id="skills" class="section">
-      <h2>Skills</h2>
+    <!-- ===== PROJECTS ===== -->
+    <section id="projects" class="section section-alt">
+      <div class="section-container">
+        <div class="section-header reveal">
+          <span class="section-tag">What I've Built</span>
+          <h2 class="section-title">Projects</h2>
+        </div>
+        <div class="project-grid">
 
-      <div class="skills-list">
-        <span>HTML</span>
-        <span>CSS</span>
-        <span>JavaScript</span>
-        <span>React.js</span>
-        <span>React Native</span>
-        <span>Laravel</span>
-        <span>C#</span>
-        <span>SQL</span>
-        <span>Tailwind CSS</span>
+          <!-- Project 1 -->
+          <div class="project-card reveal">
+            <div class="project-img-wrapper">
+              <img
+                src="images/kdgym.png"
+                alt="KDGym Membership Portal"
+                class="project-img clickable-img"
+                data-title="KDGym Membership Portal"
+                onerror="this.parentElement.classList.add('img-error'); this.style.display='none';"
+              />
+              <div class="project-img-placeholder">
+                <span class="placeholder-label">KDGym</span>
+              </div>
+              <div class="project-overlay">
+                <span class="overlay-icon">&#128269;</span>
+              </div>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">KDGym Membership Portal</h3>
+              <p class="project-desc">
+                A gym membership portal designed for managing gym members, QR code check-ins,
+                attendance logs, and admin/staff monitoring.
+              </p>
+              <div class="tech-tags">
+                <span>Laravel</span>
+                <span>PHP</span>
+                <span>TypeScript</span>
+                <span>JavaScript</span>
+                <span>React Native</span>
+                <span>NativeWind</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 2 -->
+          <div class="project-card reveal">
+            <div class="project-img-wrapper">
+              <img
+                src="images/paysync.png"
+                alt="PaySync Payroll and Scheduling System"
+                class="project-img clickable-img"
+                data-title="PaySync Web-based Payroll and Scheduling System"
+                onerror="this.parentElement.classList.add('img-error'); this.style.display='none';"
+              />
+              <div class="project-img-placeholder">
+                <span class="placeholder-label">PaySync</span>
+              </div>
+              <div class="project-overlay">
+                <span class="overlay-icon">&#128269;</span>
+              </div>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">PaySync Web-based Payroll and Scheduling System</h3>
+              <p class="project-desc">
+                A web-based payroll and scheduling system designed for managing employee schedules,
+                attendance monitoring, worked hours, and payroll computation.
+              </p>
+              <div class="tech-tags">
+                <span>C#</span>
+                <span>Razor</span>
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>SQL</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 3 -->
+          <div class="project-card reveal">
+            <div class="project-img-wrapper">
+              <img
+                src="images/enlogada.png"
+                alt="Enlogada Web Clinic Management System"
+                class="project-img clickable-img"
+                data-title="Enlogada Web Clinic Management System"
+                onerror="this.parentElement.classList.add('img-error'); this.style.display='none';"
+              />
+              <div class="project-img-placeholder">
+                <span class="placeholder-label">Enlogada</span>
+              </div>
+              <div class="project-overlay">
+                <span class="overlay-icon">&#128269;</span>
+              </div>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Enlogada Web Clinic Management System</h3>
+              <p class="project-desc">
+                A clinic management system designed for managing clinic transactions, patient visits,
+                diagnostic test records, appointments, payments, and diagnostic history viewing.
+              </p>
+              <div class="tech-tags">
+                <span>React.js</span>
+                <span>Express.js</span>
+                <span>Axios</span>
+                <span>Tailwind CSS</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
       </div>
     </section>
 
-    <section id="achievements" class="section">
-      <h2>Achievements / Certificates</h2>
-      <p>
-        Add your certificates, awards, seminars, or school-related achievements here.
-        If you do not have certificates yet, you may write your academic achievements
-        or completed projects.
-      </p>
+    <!-- ===== SKILLS ===== -->
+    <section id="skills" class="section reveal">
+      <div class="section-container">
+        <div class="section-header">
+          <span class="section-tag">What I Know</span>
+          <h2 class="section-title">Skills</h2>
+        </div>
+        <div class="skills-grid">
+
+          <div class="skill-group reveal">
+            <div class="skill-group-header">
+              <span class="skill-icon">&#128187;</span>
+              <h3>Frontend</h3>
+            </div>
+            <div class="skill-badges">
+              <span class="skill-badge">HTML</span>
+              <span class="skill-badge">CSS</span>
+              <span class="skill-badge">JavaScript</span>
+              <span class="skill-badge">React.js</span>
+              <span class="skill-badge">Tailwind CSS</span>
+            </div>
+          </div>
+
+          <div class="skill-group reveal">
+            <div class="skill-group-header">
+              <span class="skill-icon">&#9881;&#65039;</span>
+              <h3>Backend / Frameworks</h3>
+            </div>
+            <div class="skill-badges">
+              <span class="skill-badge">Laravel</span>
+              <span class="skill-badge">Express.js</span>
+              <span class="skill-badge">C#</span>
+              <span class="skill-badge">Razor</span>
+            </div>
+          </div>
+
+          <div class="skill-group reveal">
+            <div class="skill-group-header">
+              <span class="skill-icon">&#128241;</span>
+              <h3>Mobile</h3>
+            </div>
+            <div class="skill-badges">
+              <span class="skill-badge">React Native</span>
+              <span class="skill-badge">NativeWind</span>
+            </div>
+          </div>
+
+          <div class="skill-group reveal">
+            <div class="skill-group-header">
+              <span class="skill-icon">&#128450;&#65039;</span>
+              <h3>Database / Tools</h3>
+            </div>
+            <div class="skill-badges">
+              <span class="skill-badge">SQL</span>
+              <span class="skill-badge">GitHub</span>
+              <span class="skill-badge">Vercel</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
     </section>
 
-    <section id="contact" class="section">
-      <h2>Contact Me</h2>
-      <p>Email: your-email@example.com</p>
-      <p>GitHub: https://github.com/your-username</p>
-      <p>Location: Philippines</p>
+    <!-- ===== ACHIEVEMENTS ===== -->
+    <section id="achievements" class="section section-alt">
+      <div class="section-container">
+        <div class="section-header reveal">
+          <span class="section-tag">Milestones</span>
+          <h2 class="section-title">Achievements</h2>
+          <p class="section-sub">Project milestones and academic accomplishments along my BSIT journey.</p>
+        </div>
+        <div class="achievements-grid">
+
+          <div class="achievement-card reveal">
+            <div class="achievement-icon">&#127965;&#65039;</div>
+            <div class="achievement-body">
+              <h4>Enlogada Clinic System</h4>
+              <p>
+                Completed a full-stack clinic management system for managing patient records,
+                appointments, diagnostic test results, and clinic transaction history.
+              </p>
+              <span class="achievement-tag">Project Completion</span>
+            </div>
+          </div>
+
+          <div class="achievement-card reveal">
+            <div class="achievement-icon">&#127947;</div>
+            <div class="achievement-body">
+              <h4>KDGym Membership Portal</h4>
+              <p>
+                Built a cross-platform gym portal with QR-based attendance and admin/staff
+                monitoring using React Native and Laravel.
+              </p>
+              <span class="achievement-tag">Project Completion</span>
+            </div>
+          </div>
+
+          <div class="achievement-card reveal">
+            <div class="achievement-icon">&#128188;</div>
+            <div class="achievement-body">
+              <h4>PaySync Payroll System</h4>
+              <p>
+                Developed a web-based payroll and scheduling system managing employee shifts,
+                worked hours, and automated payroll computation.
+              </p>
+              <span class="achievement-tag">Project Completion</span>
+            </div>
+          </div>
+
+          <div class="achievement-card reveal">
+            <div class="achievement-icon">&#127891;</div>
+            <div class="achievement-body">
+              <h4>BSIT Academic Progress</h4>
+              <p>
+                Continuously advancing through a Bachelor of Science in Information Technology
+                with hands-on experience in real-world system development.
+              </p>
+              <span class="achievement-tag">Academic</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section id="contact" class="section reveal">
+      <div class="section-container">
+        <div class="section-header">
+          <span class="section-tag">Let's Talk</span>
+          <h2 class="section-title">Contact Me</h2>
+          <p class="section-sub">Open to collaborations, internship opportunities, or just a good conversation.</p>
+        </div>
+        <div class="contact-grid">
+
+          <div class="contact-info">
+            <a href="mailto:devdiaz420@gmail.com" class="contact-item">
+              <div class="contact-icon">&#9993;&#65039;</div>
+              <div>
+                <strong>Email</strong>
+                <span>devdiaz420@gmail.com</span>
+              </div>
+            </a>
+            <a href="https://github.com/Diazzzz-cpu" target="_blank" rel="noopener" class="contact-item">
+              <div class="contact-icon">&#128025;</div>
+              <div>
+                <strong>GitHub</strong>
+                <span>github.com/Diazzzz-cpu</span>
+              </div>
+            </a>
+            <div class="contact-item">
+              <div class="contact-icon">&#128205;</div>
+              <div>
+                <strong>Location</strong>
+                <span>Philippines</span>
+              </div>
+            </div>
+          </div>
+
+          <form class="contact-form" id="contactForm" novalidate>
+            <div class="form-group">
+              <label for="senderName">Name</label>
+              <input type="text" id="senderName" name="senderName" placeholder="Your name" required />
+            </div>
+            <div class="form-group">
+              <label for="senderEmail">Email</label>
+              <input type="email" id="senderEmail" name="senderEmail" placeholder="your@email.com" required />
+            </div>
+            <div class="form-group">
+              <label for="senderMessage">Message</label>
+              <textarea id="senderMessage" name="senderMessage" rows="5" placeholder="What's on your mind?" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+            <div class="form-success" id="formSuccess">
+              &#10003;&nbsp; Message sent! I'll get back to you soon.
+            </div>
+          </form>
+
+        </div>
+      </div>
     </section>
 
   </main>
 
-  <footer>
-    <p>&copy; 2026 Kaye Velez. All rights reserved.</p>
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <p class="footer-logo">KV<span class="accent">.</span></p>
+      <p class="footer-copy">&copy; 2026 Kaye Velez. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
   </footer>
+
+  <!-- ===== IMAGE MODAL ===== -->
+  <div class="modal-overlay" id="modalOverlay" role="dialog" aria-modal="true" aria-label="Project image viewer">
+    <div class="modal-box">
+      <button class="modal-close" id="modalClose" aria-label="Close">&times;</button>
+      <img src="" alt="" class="modal-img" id="modalImg" />
+      <p class="modal-caption" id="modalCaption"></p>
+    </div>
+  </div>
 
   <script src="script.js"></script>
 </body>
