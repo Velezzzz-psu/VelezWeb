@@ -995,11 +995,16 @@ a.ce:hover .ce-v { color: var(--amber); }
 }
 
 .modal-img {
-  width: 100%;
+  display: block;
+  max-width: 100%;
+  max-height: 82vh;
+  width: auto;
+  height: auto;
+  object-fit: contain;
   border-radius: var(--r2);
   border: 1px solid var(--border2);
   box-shadow: var(--shadow-lg);
-  display: block;
+  margin: 0 auto;
 }
 
 .modal-cap {
